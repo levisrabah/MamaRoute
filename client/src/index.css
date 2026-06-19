@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.btn-primary {
+  @apply rounded-md bg-blue-700 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-800;
+}
+
+.btn-secondary {
+  @apply rounded-md bg-slate-200 px-6 py-3 font-semibold text-slate-800 transition-colors hover:bg-slate-300;
+}
+
+.card {
+  @apply rounded-md border border-slate-200 bg-white p-5 shadow-sm;
+}
+
+.panel {
+  @apply rounded-md border border-slate-200 bg-white p-4 shadow-sm;
+}
+
+.comparison-card {
+  @apply min-h-40 rounded-md border p-4 shadow-sm;
+}
+
+.empty-state {
+  @apply flex min-h-[520px] flex-col items-center justify-center rounded-md border border-dashed border-slate-300 bg-white p-8 text-center;
+}
+
+.risk-critical {
+  @apply border-red-500 bg-red-50;
+}
+
+.risk-high {
+  @apply border-orange-500 bg-orange-50;
+}
+
+.risk-medium {
+  @apply border-yellow-500 bg-yellow-50;
+}
+
+.risk-low {
+  @apply border-green-500 bg-green-50;
+}

@@ -1,0 +1,15 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+
+client/dist/
+server/dist/
+dist/
+
+.env
+.env.*
+
+.vscode/
+.idea/
+
+*.log.vscode/
